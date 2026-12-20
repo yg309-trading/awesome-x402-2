@@ -39,7 +39,7 @@ Projects offering pay-per-call APIs via x402.
 
 | Name | Description | Endpoints | Settlement | Status |
 |------|-------------|-----------|------------|--------|
-| [Agent Services](https://trading-ai-t7k1.onrender.com/) | Check up to 50 invoices per batch for 0.10 USDC, compare product CSVs and check tender revisions. | 50 | USDC (Base) | Live |
+| [Agent Services](https://trading-ai-t7k1.onrender.com/) | Check up to 50 invoices per batch for 0.10 USDC, compare product CSVs and check tender revisions. | 53 | USDC (Base) | Live |
 | [AsterPay](https://asterpay.io) | EUR settlement layer for AI agent commerce. Market data, sentiment, DeFi analytics, whale tracking, and more. | 13 | EUR (SEPA Instant) | ✅ Live |
 | [CDAS](https://x402.org/ecosystem) | Crypto Data Analytics Service | - | USDC | ✅ Live |
 | [JMT x402 Agent Tools](https://jmt-x402-proxy.jmthomasofficial.workers.dev) | 25 paid endpoints: web search, AI analysis, crypto data, SEC filings, company intel, news briefing, sentiment, macro dashboard. USDC on Base. | 25 | USDC (Base) | ✅ Live |
